@@ -375,3 +375,50 @@
 [23/11/2026 12:04:43] Durée totale : 4m 42s
 [23/11/2026 12:04:43] ########## Fin Sauvegarde ##########
 [23/11/2026 12:04:43] Telegram : notification envoyée
+[30/11/2026 12:00:01] ########## Début Sauvegarde Disk NVMe vers (USB+SD) ##########
+[30/11/2026 12:00:01] === Début sauvegarde vers USB ===
+[30/11/2026 12:00:01] Clé USB trouvée : /dev/sda2 déjà montée sur /media/usb
+[30/11/2026 12:00:01] Support    : Clé USB
+[30/11/2026 12:00:01] Montage    : /media/usb
+[30/11/2026 12:00:01] Espace lib : 135.98 Go
+[30/11/2026 12:00:01] Occupation SSD NVMe (source)      : 8.8% (80.2 Go / 915.3 Go)
+[30/11/2026 12:00:01] Occupation Clé USB (avant backup) : 36.7% (85.8 Go / 233.8 Go)
+[30/11/2026 12:00:01] BOOT source : /boot/firmware/
+[30/11/2026 12:00:01] Synchronisation ROOT...
+[30/11/2026 12:00:28] Rsync ROOT : OK
+[30/11/2026 12:00:28] Synchronisation BOOT...
+[30/11/2026 12:00:28] Rsync BOOT : OK
+[30/11/2026 12:00:28] Synchronisation JOURNAUX...
+[30/11/2026 12:00:28] Journaux : /var/hdd.log -> /media/usb/var/log : OK
+[30/11/2026 12:00:28] Correction des identifiants de démarrage (fstab, cmdline.txt)...
+[30/11/2026 12:00:28] /media/usb/etc/fstab : PARTUUID corrigés (cea73a38-02 -> 4ea0c9aa-02)
+[30/11/2026 12:00:28] /media/usb/boot/cmdline.txt : PARTUUID corrigés (cea73a38-02 -> 4ea0c9aa-02)
+[30/11/2026 12:00:28] Occupation Clé USB (après backup)  : 36.7% (85.8 Go / 233.8 Go)
+[30/11/2026 12:00:28] === Sauvegarde Clé USB terminée avec succès (durée : 0m 26s) ===
+[30/11/2026 12:00:28] === Début sauvegarde vers SD ===
+[30/11/2026 12:00:28] Carte SD trouvée : /dev/mmcblk0p2 déjà montée sur /media/jfbrunet/rootfs
+[30/11/2026 12:00:28] Support    : Carte SD
+[30/11/2026 12:00:28] Montage    : /media/jfbrunet/rootfs
+[30/11/2026 12:00:28] Espace lib : 131.19 Go
+[30/11/2026 12:00:28] Occupation SSD NVMe (source)      : 8.8% (80.2 Go / 915.3 Go)
+[30/11/2026 12:00:28] Occupation Carte SD (avant backup) : 38.6% (90.0 Go / 233.1 Go)
+[30/11/2026 12:00:28] BOOT source : /boot/firmware/
+[30/11/2026 12:00:28] Synchronisation ROOT...
+[30/11/2026 12:00:54] Rsync ROOT : OK
+[30/11/2026 12:00:54] Montage de /dev/mmcblk0p1 -> /media/jfbrunet/rootfs/boot
+[30/11/2026 12:00:54] Synchronisation BOOT...
+[30/11/2026 12:00:54] Rsync BOOT : OK
+[30/11/2026 12:00:54] Synchronisation JOURNAUX...
+[30/11/2026 12:00:54] Journaux : /var/hdd.log -> /media/jfbrunet/rootfs/var/log : OK
+[30/11/2026 12:00:54] Correction des identifiants de démarrage (fstab, cmdline.txt)...
+[30/11/2026 12:00:55] /media/jfbrunet/rootfs/etc/fstab : PARTUUID corrigés (cea73a38-02 -> 2e767340-02)
+[30/11/2026 12:00:55] /media/jfbrunet/rootfs/boot/cmdline.txt : PARTUUID corrigés (cea73a38-02 -> 2e767340-02)
+[30/11/2026 12:00:55] Occupation Carte SD (après backup)  : 38.6% (90.0 Go / 233.1 Go)
+[30/11/2026 12:00:55] === Sauvegarde Carte SD terminée avec succès (durée : 0m 26s) ===
+[30/11/2026 12:00:55] Démontage BOOT...
+[30/11/2026 12:00:55] ---------- Résumé ----------
+[30/11/2026 12:00:55]   USB  : OK
+[30/11/2026 12:00:55]   SD   : OK
+[30/11/2026 12:00:55] Durée totale : 0m 53s
+[30/11/2026 12:00:55] ########## Fin Sauvegarde ##########
+[30/11/2026 12:01:10] Telegram : notification envoyée
